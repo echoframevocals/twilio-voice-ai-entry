@@ -1,0 +1,2 @@
+{"name":"twilio-voice-ai-entry","version":"0.1.0","private":true,"description":"Draft Twilio Voice AI Hackathon prototype; not final submitted.","main":"server.js","scripts":{"start":"node server.js"},"engines":{"node":">=18"},"license":"MIT"}
+
